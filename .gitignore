@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.env
+secrets.json
+commands.json
+config.json
+*.log
+*.log.*
+icons/icons_preview.png
